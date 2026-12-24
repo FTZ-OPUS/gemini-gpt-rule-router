@@ -1,0 +1,12 @@
+# Build outputs (uploaded via GitHub Releases instead)
+dist/
+
+# Intermediate iconset folder
+resources/AppIcon.iconset/
+
+# macOS / Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+*.log
